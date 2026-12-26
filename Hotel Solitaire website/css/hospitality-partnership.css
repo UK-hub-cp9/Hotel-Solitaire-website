@@ -1,0 +1,38 @@
+/* Hospitality partnership: typography-led dark opening for property owners */
+.statement{padding:80px 0 190px}
+.statement h1{font-size:clamp(44px,8vw,112px);letter-spacing:-3px;margin:14px 0 34px;max-width:1100px}
+.statement h1 em{font-style:italic;color:#e2c47f}
+.statement .two-col .actions{margin:0}
+.statement .outline{color:#fff}
+.statement .outline:hover{background:#ffffff1c}
+.lifted{margin:-130px auto 0}
+.lifted img{display:block;width:100%;height:clamp(260px,42vw,540px);object-fit:cover}
+.lifted figcaption{font-size:12px;color:var(--muted);padding-top:10px;text-align:right}
+
+.big-numbers{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-top:20px}
+.big-numbers div{padding:20px;border-left:1px solid var(--line)}
+.big-numbers div:first-child{border:0}
+.big-numbers b{display:block;font:clamp(56px,7vw,96px)/1.1 Georgia,serif;color:var(--olive)}
+
+.faq.models{margin-top:34px;padding:0;max-width:none;border-top:1px solid var(--ink)}
+.models details{padding:0;border-bottom:1px solid var(--ink)}
+.models summary{display:flex;align-items:center;gap:26px;padding:28px 0;font:clamp(22px,2.6vw,34px) Georgia,serif;list-style:none}
+.models summary::-webkit-details-marker{display:none}
+.models summary::after{content:'+';margin-left:auto;color:var(--mustard)}
+.models details[open] summary::after{content:'–'}
+.models summary small{font:700 12px Arial,sans-serif;color:var(--mustard);letter-spacing:1px}
+.models p{margin:0;padding:0 0 30px 46px;max-width:760px;line-height:1.9;color:var(--muted);font-size:14.5px}
+
+.strengths{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;border-top:1px solid #ffffff2b;border-left:1px solid #ffffff2b}
+.strengths div{padding:32px;border-right:1px solid #ffffff2b;border-bottom:1px solid #ffffff2b}
+
+.building{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+
+@media(max-width:860px){
+  .statement{padding:44px 0 160px}
+  .statement h1{letter-spacing:-1.5px}
+  .big-numbers,.strengths{grid-template-columns:1fr}
+  .big-numbers div{border-left:0;border-top:1px solid var(--line)}
+  .models summary{gap:16px;padding:22px 0}
+  .models p{padding-left:0}
+}
