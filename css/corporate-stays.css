@@ -20,9 +20,6 @@
 .day div::before{content:'';position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--mustard)}
 .day time{display:block;font:30px Georgia,serif;margin-bottom:6px}
 
-.company-cells{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:30px}
-.company-cells span{padding:28px 10px;text-align:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:19px Georgia,serif;color:#565e49;background:var(--paper)}
-
 .side-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
 
 @media(max-width:860px){
@@ -34,5 +31,4 @@
   .day{grid-template-columns:1fr}
   .day div{border-top:0;border-left:2px solid var(--mustard);padding:0 0 28px 24px}
   .day div::before{top:6px;left:-7px}
-  .company-cells{grid-template-columns:1fr 1fr}
 }
