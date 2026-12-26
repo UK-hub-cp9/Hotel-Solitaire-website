@@ -28,6 +28,11 @@ h3{font-size:24px;margin:0 0 10px}
 .enquiry .full{grid-column:1/-1}
 .enquiry button{justify-self:start}
 
+.company-cells{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:30px}
+.company-cells span{display:grid;place-items:center;min-height:100px;padding:20px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.company-cells img{width:auto;height:auto;max-width:min(140px,100%);max-height:46px}
+@media(max-width:860px){.company-cells{grid-template-columns:1fr 1fr}}
+
 .close-strip{padding:70px 0;text-align:center}
 .close-strip .actions{justify-content:center;margin-bottom:0}
 .close-strip .outline{color:#fff}
